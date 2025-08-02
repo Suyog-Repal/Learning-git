@@ -1,2 +1,2 @@
 this is the chapter  2 
-i m learning the git commands 
+i m learning the git commands
